@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="no-referrer">
-    <meta name="description" content="美国国家航空航天局开发了开源机器学习基础模型BridgeRNA，该模型基于人类和小鼠的空间飞行及生物医学数据训练而成。在测试中，其基因表达预测值与实际测量值高度相关，并在多类癌症的生存风险预测中表现优异。该模型旨在研究空间飞行对宇航员健康的影响，识别相关疾病基因并预测药物敏感性。目前已在开源平台发布，将为太空探索与地球精准医疗提供重要的数据分析支持。">
+    <meta name="description" content="麻省理工学院研究团队开发出名为CLEF的全新人工智能基础模型，该模型仅通过二十分钟的脑电图数据即可直接解读大脑电活动。研究表明，该模型在包含疾病、药物及脑电图表现在内的数百项临床任务中表现优异，平均受试者工作特征曲线下面积显著提升。尽管展现出强大的多模态学习与泛化能力，且在外部数据集上表现稳健，但该研究结果尚未确立其直接的临床诊断效用，未来仍需更多验证以明确其在临床诊疗中的应用价值。">
     <meta name="theme-color" content="#f3f0e8">
-    <title>美国宇航局推出支持医学研究的基础模型 · Daily Insight</title>
+    <title>解读大脑自身的语言：人工智能模型学会直接从脑电图识别疾病和药物效应 · Daily Insight</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -568,8 +568,8 @@
                         <span aria-hidden="true">·</span>
                         <span>MedicalXpress</span>
                     </div>
-                    <h1 class="article-title">美国宇航局推出支持医学研究的基础模型</h1>
-                    <p class="article-title-en" lang="en">NASA launches foundation model to support medical research</p>
+                    <h1 class="article-title">解读大脑自身的语言：人工智能模型学会直接从脑电图识别疾病和药物效应</h1>
+                    <p class="article-title-en" lang="en">Reading the brain&#39;s own language: AI model learns to spot diseases and drug effects directly from EEG</p>
                 </div>
 
                 <dl class="article-facts" aria-label="文章信息">
@@ -589,7 +589,7 @@
             </header>
 
             <figure class="shell hero-image">
-                <img src="https://scx2.b-cdn.net/gfx/news/hires/2026/nasa-launches-foundati.jpg" alt="" aria-hidden="true">
+                <img src="https://scx2.b-cdn.net/gfx/news/hires/2026/reading-the-brains-own.jpg" alt="" aria-hidden="true">
             </figure>
 
             <section class="shell insight-section" aria-labelledby="insight-title">
@@ -598,7 +598,7 @@
                         <p class="section-kicker">AI Insight</p>
                         <h2 id="insight-title" class="insight-title">深度解析</h2>
                     </div>
-                    <p class="insight-copy">本文介绍的 BridgeRNA 是NASA开发的一款基于人类和小鼠生物数据训练的开源机器学习基础模型，旨在通过海量无标签数据解析复杂的基因表达模式。在医学和生物信息学领域，基础模型能够突破人类直觉的局限，高效整合独立开展的组学实验数据。通过先进的掩码预测与生存风险分析，该模型在肿瘤基因表达评估和预后分层中展现出卓越的临床预测效能。这一技术不仅能够深入揭示微重力与空间辐射等极端环境对航天员生理系统的分子机制影响，加速精准医学与太空生物学研究，其开源属性还进一步赋能全球科研人员，为地面肿瘤学研究、疾病机制探索及新型治疗靶点的发现提供了强有力的计算工具，极大地推动了航空航天医学与临床遗传学的发展。</p>
+                    <p class="insight-copy">本文深入探讨了基于大语言模型架构改造的脑电图（EEG）基础模型 CLEF。该模型突破了传统神经生理学检查的局限，通过无监督的 Tokenizer 将数百万维的多通道脑电信号转化为类似文本的“脑电图语言字典”，并利用 Transformer 架构捕捉长程时序特征。在医学机制上，CLEF 不仅关注传统神经疾病，还通过多模态对齐学习，挖掘出潜在于脑电波中的全身性系统病变（如肝病、药物代谢反应）特征。这种将电生理信号与电子健康记录（EHR）深度融合的技术路径，标志着医疗 AI 正从依赖医生的主观文本记录，转向直接解码复杂生物物理信号的新阶段。尽管目前该技术尚不具备直接的临床诊断效能，但它为神经药理学研究、大规模脑电筛查以及智能化临床决策支持系统奠定了坚实的范式基础。</p>
                 </div>
             </section>
 
@@ -616,39 +616,65 @@
                         </header>
                         <div class="article-prose prose-en" lang="en">This article has been reviewed according to Science X&#39;s editorial process and policies . Editors have highlighted the following attributes while ensuring the content&#39;s credibility:
 
-BridgeRNA is an open-source gene expression model trained on human and mouse data for spaceflight and biomedical research. Predicted and measured tumor gene expression had a correlation of nearly 0.90 with 70% of the data masked. For survival risk prediction, the model outperformed at least one of two comparators in 21 of 32 cancer types and both in eight.
+CLEF, trained with clinical records, uses 20-minute EEGs alone to identify patterns associated with diseases, medications and EEG findings. It outperformed prior models on 227 of 234 tasks, raising mean AUROC from 0.65 to 0.74, and outperformed baselines on three external datasets. These results do not establish diagnostic utility.
 
-NASA conducts experiments aboard the International Space Station to understand how space travel affects biological systems. Data from these experiments were used to train the BridgeRNA foundation model. Credit: NASA
+The team&#39;s &#34;CLEF&#34; model learns to read health information directly from the brain&#39;s electrical activity, rather than from what doctors have written down about a patient. Credit: Massachusetts Institute of Technology
 
-Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth. BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes, identify genes associated with different conditions and predict drug sensitivity across different cancer types.
+A routine electroencephalogram (EEG) can tell a neurologist whether someone is having seizures. What it doesn&#39;t reveal, however, is whether that person has liver disease or cerebral palsy or whether they take common sleep medications. But a new AI model from MIT&#39;s Computer Science and Artificial Intelligence Laboratory (CSAIL) can pick up signs of all three and of hundreds of other conditions and drugs—from the same 20-minute recording.
 
-The model is now publicly available on the platform Hugging Face for anyone to download and use, with the complete codebase published on GitHub. Users can visit the BridgeRNA visualization portal to interact with the model at the sample level.
+The model, called &#34;CLEF,&#34; was developed by a team led by MIT professor Dina Katabi. It learns to read health information directly from the brain&#39;s electrical activity, rather than from what doctors have simply written down about a patient. &#34;We think about EEG as the language of the brain,&#34; says Katabi. &#34;The goal is to build a foundation model that understands that language directly, as the brain is generating it and speaking about its own condition.&#34; A single model, trained once, picks up signatures of hundreds of diseases and medications at the same time, including some that EEG is not normally used to detect.
 
-&#34;The purpose of NASA&#39;s foundation models is to release them to the community to spur further innovation, development and exploration,&#34; said Matt McClure, data science innovation lead at the Office of the Chief Science Data Officer, NASA Headquarters, Washington. &#34;We&#39;re hoping, based on what we&#39;ve seen in our testing, that BridgeRNA can potentially be useful for identifying new therapies or treatments to other types of disorders, diseases or cancers.&#34;
+The team trained CLEF on the Harvard Electroencephalography Database, which pools recordings from four Boston hospitals: more than 260,000 sessions, totaling about 2 million hours, from more than 108,000 patients. The study is available on the arXiv preprint server.
 
-This multidimensional visualization shows similarities in gene expression profiles across nearly 1 million human and mouse samples, with colors indicating tissue type, as mapped by NASA&#39;s new BridgeRNA foundation model. NASA released BridgeRNA on an open-source basis so that anyone can use it to conduct machine learning studies about living systems in space and on Earth. Credit: Walter Alvarado/NASA
+Learning the brain language
 
-The NASA team tested BridgeRNA by making it classify genes and comparing its accuracy with that of other machine learning models. In one test, BridgeRNA was asked to evaluate tumor profiles with some data purposely masked to see if it could still fill in the rest of the dataset. The model maintained a correlation of nearly 0.90 between predicted and measured gene expression (with 1.0 being a perfect correlation), even when the team removed 70% of the data. This represents stronger performance than that of the other models tested, including one that was over three times as large as BridgeRNA.
+Every second, the brain broadcasts a stream of electrical activity that an EEG can capture from electrodes on the scalp. More than a million clinical EEGs are performed in the United States each year, yet up to three-quarters are read by clinicians without specialized training in neurophysiology. Even for experts, reviewing a recording is slow, manual work, and much of what the signal might reveal about a person&#39;s health goes unread.
 
-Another test involved seeing how well BridgeRNA could predict patient survival risk for different types of cancers. Compared with two other prediction methods, BridgeRNA scored higher than at least one of the methods for 21 out of 32 cancer types tested, including eight cancer types for which it scored higher than both. This shows that the model preserved biological information useful for predicting patient survival risk.
+The MIT approach borrows from the large language models behind today&#39;s chatbots. First, CLEF learns a &#34;dictionary&#34; of EEG patterns: a tokenizer compresses a full 20-minute, 19-channel recording (that&#39;s nearly 5 million raw data points) into 2,048 discrete units, much as text is broken into words. Then a transformer model learns how those units fit together and what sequences of them mean.
 
-A foundation model is a machine learning model trained on an enormous amount of unlabeled data, which allows the platform to begin detecting patterns in the data that humans might not notice on their own. The model can then be fine-tuned for specific applications using much smaller amounts of labeled data.
+&#34;We learn a codebook: the dictionary of the EEG language,&#34; says Peng Cao, an MIT CSAIL Ph.D. student and co-lead author of the paper. &#34;That lets us turn a very long, multichannel recording into something the model can actually digest.&#34;
 
-&#34;BridgeRNA helps find patterns across datasets, even though these experiments have been independently done, to tease out better insights,&#34; said BridgeRNA creator Walter Alvarado, a scientist at NASA&#39;s Ames Research Center in California&#39;s Silicon Valley. &#34;It gives the data a new life.&#34;
+Training happens in two stages. First, the model hides parts of the recording and learns to fill them in, picking up the brain&#39;s internal structure on its own. Then it aligns what it sees in the EEG with two kinds of clinical information: neurologists&#39; written reports on each recording and the patient&#39;s broader electronic health record, including diagnoses and medications.
 
-The AVATAR (A Virtual Astronaut Tissue Analog Response) investigation will use organ-on-a-chip devices, or organ chips, to study the effects of increased radiation and microgravity on human health. With limited opportunities for spaceflight studies, BridgeRNA could accelerate research by helping predict individual responses to spaceflight. Credit: Josh Valcarcel/NASA
+That alignment only happens during training. When the model is put to use, it needs nothing but the EEG.
 
-NASA trained the BridgeRNA model on data from the agency&#39;s Open Science Data Repository, the National Institutes of Health&#39;s Gene Expression Omnibus processed by ARCHS4 and other open, public data sources. The training data included both human and mouse samples, meaning that BridgeRNA may be particularly useful for insights about conserved genes shared by humans and model organisms like mice. The NASA Advanced Supercomputing facility at NASA Ames provided the computational power to train the model.
+Two lines of work have come close to this, but from opposite directions. Existing EEG foundation models grew out of brain-computer interface research, where the goal is to decode a person&#39;s intention, such as moving a robotic arm, from a few seconds of signal. Diseases and drugs, by contrast, leave broader, slower traces across a whole session. Separately, medical foundation models trained on clinical notes and billing codes can predict diagnoses, but they work only with information a doctor has already written down.
 
-The Open Science Data Repository contains data from biological spaceflight and ground analog experiments. By including data from the extreme environment of space in BridgeRNA&#39;s training dataset, the team ensured that the model could be used to help answer some of NASA&#39;s most urgent questions.
+Hundreds of tasks, one model
 
-As NASA prepares to send humans to live and work on the moon and Mars, scientists continue to investigate new measures to further protect astronauts from spaceflight hazards such as muscle atrophy, bone loss and radiation exposure. BridgeRNA can help researchers translate findings from mice to humans and improve how NASA protects astronauts. This advances the NASA Biological and Physical Science Division&#39;s Precision Health goals, while the open-source nature of the model means that anyone can apply it to biological research on Earth, too.
+The researchers then built a benchmark of 234 clinical tasks: 120 diseases, 99 medications and 15 EEG findings typically noted by neurologists. CLEF outperformed five leading EEG foundation models on 227 of them, raising the average score (measured by AUROC, where 0.5 is a coin flip and 1.0 is perfect) from 0.65 for the best prior model to 0.74.
 
-BridgeRNA is the latest in a series of open-source foundation models trained on NASA data to accelerate scientific innovation. The project, led by the Office of the Chief Science Data Officer, has previously released the Prithvi Earth science foundation models, the Surya heliophysics foundation model and the Lunar Foundation Model, all of which were created in collaboration with IBM.
+&#34;For decades, we&#39;ve been recording EEGs primarily to answer a narrow set of neurological questions. But the brain&#39;s electrical activity contains much more information than we traditionally extract from it. What&#39;s exciting is that we&#39;re beginning to uncover an entirely new layer of clinical information from recordings we already collect,&#34; says Ali Mirzazadeh, an MIT CSAIL Ph.D. student and co-lead author of the paper.
 
-Key medical concepts Gene Expression
+The gains were largest where EEG isn&#39;t typically used. The anesthetic propofol, which doctors routinely monitor with EEG, was easy for every model. But for cerebral palsy, CLEF&#39;s score jumped from 0.71 to 0.88 once it learned from clinical records, and for the sleep medication trazodone, from 0.64 to 0.81. Other big improvements came for Alzheimer&#39;s disease, alcoholic liver disease and the painkiller morphine.
 
-Clinical categories OncologyClinical genetics</div>
+CLEF also held up on previously unseen data from outside hospitals, including two datasets from Temple University Hospital in Philadelphia and a sleep-study dataset recorded with just six channels. It beat every baseline on all three, even though the competing models had been trained on the Temple data themselves.
+
+To test whether the model was truly learning physiology rather than memorizing associations, the researchers retrained it with 20% of the benchmark&#39;s diseases, drugs and EEG findings (45 concepts in all) scrubbed from the reports and health records. The model never encountered those terms during training. Yet when tested on them, it performed just as well as the version that had seen them.
+
+Performance also climbed steadily as the team scaled up both the model and the training data, with no sign of leveling off—the same kind of scaling that has driven progress in language models. And the model stayed useful with far fewer electrodes: With only the three channels used in standard sleep studies, it kept most of its accuracy.
+
+Not a diagnosis. Yet.
+
+The researchers are careful to frame CLEF as a foundation, not a clinical tool. Detecting a signal associated with Alzheimer&#39;s disease or autism is not the same as diagnosing either one. &#34;Before something is used clinically for diagnosis, you need way more checkpoints,&#34; says Katabi. &#34;Does it detect autism, or a broader class of conditions that includes autism? Can it distinguish autism from something close to it? These questions have to be answered.&#34;
+
+The current model also summarizes a whole session at once, so it isn&#39;t built for real-time monitoring, such as tracking sedation during surgery. Its 20-minute window is too short to capture full sleep cycles, and it can&#39;t yet explain which parts of a recording drove a given prediction.
+
+Katabi sees a staged path to the clinic. First, the model could serve researchers studying how drugs affect the brain across populations. Next, it could support clinicians as an analysis tool they interpret alongside other tests. Only after that would the most robust individual markers go to the U.S. Food and Drug Administration for clearance.
+
+For Katabi, the work is part of a larger shift. &#34;AI is moving from understanding images and text in the digital world to understanding the physical world,&#34; she says. &#34;And what is a more important physical system than the human body?&#34;
+
+Researchers in the field view this as an advancement in how we examine EEG. &#34;By modeling entire recordings and grounding them in neurologists&#39; reports and patient records, CLEF captures what short-window models miss: the way EEG patterns recur and evolve over time in a clinical context,&#34; says Neguine Rezaii, an assistant professor of neurology at Harvard Medical School who wasn&#39;t involved in the research. &#34;This innovation brings automated EEG analysis much closer to how expert interpretation works.&#34;
+
+&#34;What makes this work exciting is that the researchers are rethinking what AI models should learn from brain activity, how much context they need, and how to measure whether that learning is actually useful,&#34; adds Kateryna Shapovalenko, research data program manager at Meta Superintelligence Labs, who also wasn&#39;t involved in the research. &#34;This is an important step toward building AI systems that can better understand brain signals and support real-world clinical applications.&#34;
+
+Cao, Mirzazadeh and Katabi wrote the paper with Jong Woo Lee of Brigham and Women&#39;s Hospital and Harvard Medical School and Aleksandar Videnovic of Massachusetts General Hospital and Harvard Medical School. The research will be presented at NeurIPS 2026 in Sydney in December.
+
+Publication details Peng Cao et al., CLEF: EEG Foundation Model for Learning Clinical Semantics, arXiv (2026). DOI: 10.48550/arxiv.2605.10817 Journal information: arXiv
+
+Key medical concepts Electroencephalogramselectrical activity
+
+Clinical categories NeurologyClinical pharmacology</div>
                     </section>
 
                     <section class="language-column" aria-labelledby="translation-heading">
@@ -656,41 +682,66 @@ Clinical categories OncologyClinical genetics</div>
                             <h3 id="translation-heading">中文翻译</h3>
                             <span>AI Translation</span>
                         </header>
-                        <div class="article-prose prose-zh">本文已根据 Science X 的编辑流程和政策进行了审查。编辑在确保内容可信度的同时，重点强调了以下属性：
+                        <div class="article-prose prose-zh">本文根据《科学快讯》的编辑流程和政策进行了审核。编辑在确保内容可信度的同时，强调了以下特点：
 
-BridgeRNA 是一个开源基因表达模型，经过人和小鼠数据的训练，用于太空飞行和生物医学研究。在遮蔽 70% 数据的情况下，预测的和测得的肿瘤基因表达之间的相关性接近 0.90。在生存风险预测方面，该模型在 32 种癌症类型中的 21 种里优于两个对照模型中的至少一个，在 8 种癌症中优于两者。
+CLEF 模型通过临床记录进行训练，仅凭 20 分钟的脑电图（EEG）就能识别与疾病、药物和脑电图检查结果相关的模式。在 234 项任务中的 227 项上，它的表现优于以往的模型，将平均受试者工作特征曲线下面积（AUROC）从 0.65 提升至 0.74，并且在三个外部数据集上的表现也超越了基准模型。这些结果尚不能确立其诊断实用性。
 
-美国宇航局在国际空间站上进行实验，以了解太空旅行如何影响生物系统。这些实验的数据用于训练 BridgeRNA 基础模型。图片来源：美国宇航局
+该团队的 CLEF 模型学会了直接从大脑的电活动中读取健康信息，而不是通过医生对患者病情的文字记录。图片来源：麻省理工学院
 
-美国宇航局的科学家创造了 BridgeRNA，这是一个在生物数据上训练的开源机器学习模型，为可能改善太空和地球健康状况的研究打开了大门。BridgeRNA 是一个基础模型，可以帮助研究人员调查太空飞行条件如何影响宇航员、研究患者生存结果、识别与不同条件相关的基因并预测不同癌症类型的药物敏感性。
+常规脑电图（EEG）可以告诉神经科医生某人是否正在发作癫痫。然而，它无法揭示的是该患者是否患有肝病或脑瘫，或者他们是否服用了常见的安眠药。但是，麻省理工学院（MIT）计算机科学与人工智能实验室（CSAIL）的一项新人工智能模型，可以从同一份 20 分钟的记录中捕捉到上述所有三种情况以及数百种其他疾病和药物的迹象。
 
-该模型现在已在 Hugging Face 平台上公开，供任何人下载和使用，完整的代码库也已发布在 GitHub 上。用户可以访问 BridgeRNA 可视化门户网站，在样本级别与模型进行交互。
+这个名为 CLEF 的模型由麻省理工学院教授迪娜·卡塔比（Dina Katabi）领导的团队开发。它学会了直接从大脑的电活动中读取健康信息，而不是简单地读取医生对患者的文字记录。卡塔比表示：“我们将脑电图视为大脑的语言。我们的目标是构建一个基础模型，在大脑产生这种语言并表达自身健康状况的同时，直接理解这种语言。”一个经过单次训练的模型可以同时捕捉到数百种疾病和药物的特征，其中包括一些通常不用于通过脑电图检测的疾病和药物。
 
-美国宇航局华盛顿总部的首席科学数据官办公室数据科学创新负责人马特·麦克卢尔说：“美国宇航局基础模型的目的是将其发布给社群，以刺激进一步的创新、发展和探索。根据我们在测试中看到的情况，我们希望 BridgeRNA 有可能用于识别针对其他类型失调症、疾病或癌症的新疗法或治疗方法。”
+该团队在哈佛脑电图数据库（Harvard Electroencephalography Database）上对 CLEF 进行了训练，该数据库汇集了波士顿四家医院的记录：来自 108,000 多名患者的 260,000 多次会话，总计约 200 万小时。该研究可在 arXiv 预印本服务器上查阅。
 
-这种多维可视化显示了近 100 万个人类和小鼠样本中基因表达谱的相似性，颜色表示组织类型，由美国宇航局的新 BridgeRNA 基础模型绘制。美国宇航局以开源方式发布了 BridgeRNA，以便任何人都可以使用它来对太空和地球上的生命系统进行机器学习研究。图片来源：沃尔特·阿尔瓦拉多/美国宇航局
+学习大脑语言
 
-美国宇航局团队通过让 BridgeRNA 对基因进行分类，并将其准确度与其他机器学习模型进行比较，对 BridgeRNA 进行了测试。在一次测试中，BridgeRNA 被要求评估肿瘤谱，其中部分数据被刻意遮蔽，以观察它是否仍能填补数据集的其余部分。即使团队移除了 70% 的数据，该模型在预测的和测得的基因表达之间仍保持了接近 0.90 的相关性（1.0 为完美相关）。这表现出比测试的其他模型更强的性能，其中包括一个体积比 BridgeRNA 大三倍以上的模型。
+每秒钟，大脑都会广播一股电活动流，头皮上的电极可以捕捉到这些电活动。美国每年进行超过一百万次临床脑电图检查，然而多达四分之三的检查是由没有接受过神经生理学专业培训的临床医生解读的。即使对专家而言，审查一份记录也是一项缓慢的手工工作，信号可能揭示的大量个人健康信息并未得到解读。
 
-另一项测试涉及观察 BridgeRNA 预测不同类型癌症患者生存风险的能力。与另外两种预测方法相比，BridgeRNA 在测试的 32 种癌症类型中有 21 种得分高于其中至少一种方法，其中包括 8 种癌症类型，其得分高于这两种方法。这表明该模型保留了对预测患者生存风险有用的生物学信息。
+麻省理工学院的方法借鉴了当今聊天机器人背后的大型语言模型。首先，CLEF 学习了脑电图模式的“字典”：分词器将完整的 20 分钟、19 通道记录（相当于近 500 万个原始数据点）压缩成 2,048 个离散单元，这非常类似于将文本分解成单词。然后，Transformer 模型学习这些单元是如何组合在一起的以及它们的序列意味着什么。
 
-基础模型是一种在大量未标记数据上训练的机器学习模型，这使得该平台能够开始检测人类自己可能注意不到的数据模式。然后，可以使用少量得多的标记数据针对特定应用对该模型进行微调。
+麻省理工学院 CSAIL 博士生兼该论文的共同第一作者曹鹏（Peng Cao）表示：“我们学习了一个代码本：脑电图语言的字典。这使我们能够将一个非常长的多通道记录转化为模型真正能够消化的内容。”
 
-加利福尼亚州硅谷美国宇航局艾姆斯研究中心的科学家、BridgeRNA 的创造者沃尔特·阿尔瓦拉多说：“BridgeRNA 有助于在各个数据集之间寻找模式，尽管这些实验是独立进行的，但可以挖掘出更好的见解。它赋予了数据新的生命。”
+训练分为两个阶段。首先，模型隐藏记录的一部分并学会将其填补，从而自行掌握大脑的内部结构。然后，它将脑电图中所看到的内容与两种临床信息进行对齐：神经科医生对每份记录的书面报告以及患者更广泛的电子健康记录（包括诊断和用药情况）。
 
-AVATAR（虚拟宇航员组织类似物响应）调查将使用芯片上的器官设备或器官芯片来研究辐射增加和微星重力对人类健康的影响。由于太空飞行研究的机会有限，BridgeRNA 可以通过帮助预测对太空飞行的个体反应来加速研究。图片来源：约什·瓦尔卡塞尔/美国宇航局
+这种对齐只在训练期间发生。当模型投入使用时，它除了脑电图之外什么都不需要。
 
-美国宇航局使用来自该机构开放科学数据库、国立卫生研究院基因表达综合库（经 ARCHS4 处理）以及其他开放公共数据源的数据对 BridgeRNA 模型进行了训练。训练数据包括人类和小鼠样本，这意味着 BridgeRNA 对于了解人类和小鼠等模式生物共享的保守基因的见解可能特别有用。美国宇航局艾姆斯中心的美国宇航局高级超级计算设施为训练模型提供了计算能力。
+此前有两类研究接近这一方向，但切入点截然相反。现有的脑电图基础模型是从脑机接口研究中发展而来的，其目标是从几秒钟的信号中解码个人的意图，例如移动机械臂。相比之下，疾病和药物会在整个会话中留下更广泛、更缓慢的痕迹。另外，根据临床记录和计费代码训练的医学基础模型可以预测诊断，但它们只能利用医生已经写下的信息。
 
-开放科学数据库包含来自生物太空飞行和地面类似实验的数据。通过将来自太空极端环境的数据纳入 BridgeRNA 的训练数据集中，该团队确保了该模型可用于帮助回答美国宇航局一些最紧迫的问题。
+数百个任务，一个模型
 
-随着美国宇航局准备将人类送往月球和火星生活和工作，科学家们继续研究新的措施，以进一步保护宇航员免受太空飞行危害，如肌肉萎缩、骨质流失和辐射暴露。BridgeRNA 可以帮助研究人员将小鼠的研究结果转化为人类的研究结果，并改善美国宇航局保护宇航员的方式。这推进了美国宇航局生物和物理科学司的精准健康目标，而该模型的开源性质意味着任何人也可以将其应用于地球上的生物学研究。
+研究人员随后构建了一个包含 234 项临床任务的基准测试：120 种疾病、99 种药物以及神经科医生通常记录的 15 种脑电图发现。在其中的 227 项任务中，CLEF 的表现优于五个领先的脑电图基础模型，将平均得分（通过 AUROC 衡量，其中 0.5 代表随机猜测，1.0 代表完美）从先前最佳模型的 0.65 提高到了 0.74。
 
-BridgeRNA 是在美国宇航局数据上训练以加速科学创新的一系列开源基础模型的最新成员。该项目由首席科学数据官办公室领导，此前曾发布 Prithvi 地球科学基础模型、Surya 日地物理基础模型和月球基础模型，所有这些模型都是与 IBM 合作创建的。
+麻省理工学院 CSAIL 博士生兼该论文的共同第一作者阿里·米尔扎扎德（Ali Mirzazadeh）表示：“几十年来，我们记录脑电图主要是为了回答一组狭窄的神经学问题。但大脑的电活动包含的信息远远多于我们传统上从中提取的信息。令人兴奋的是，我们开始从已经收集的记录中发掘出一层全新的临床信息。”
 
-关键医学概念 基因表达
+在通常不使用脑电图的领域，性能提升最为显著。医生常规用脑电图监测的麻醉药异丙酚对所有模型来说都很容易识别。但是对于脑瘫，CLEF 在从临床记录中学习后，其得分从 0.71 跃升至 0.88；对于睡眠药物曲唑酮，得分从 0.64 跃升至 0.81。阿尔茨海默病、酒精性肝病和镇痛药吗啡也获得了其他显著的性能提升。
 
-临床类别 肿瘤学 临床遗传学</div>
+CLEF 在来自外部医院先前未见过的数据上也表现良好，其中包括来自费城天普大学医院的两个数据集以及一个仅用六个通道记录的睡眠研究数据集。它在所有这三个数据集上都击败了每一个基准模型，尽管竞争模型本身就是在天普的数据上进行训练的。
+
+为了测试模型是真的在学习生理学，还是仅仅在死记硬背关联性，研究人员重新训练了该模型，并在报告和健康记录中抹去了基准测试中 20% 的疾病、药物和脑电图发现（共 45 个概念）。模型在训练期间从未遇到过这些术语。然而，当对它们进行测试时，其表现与见过这些术语的版本一样出色。
+
+随着团队扩大模型规模和训练数据，性能也稳步攀升，没有出现趋于平缓的迹象——这与推动语言模型发展的规模化路径如出一辙。而且该模型在使用远少于以往的电极时依然保持实用性：仅使用标准睡眠研究中使用的三个通道，它就保持了大部分的准确率。
+
+尚非诊断工具。但未来可期。
+
+研究人员谨慎地将 CLEF 框架定位为一个基础模型，而非临床工具。检测与阿尔茨海默病或自闭症相关的信号并不等于诊断其中任何一种疾病。卡塔比指出：“在某项技术被临床用于诊断之前，你需要更多的检查点。它检测到的是自闭症，还是包含自闭症在内的一大类病症？它能否将自闭症与与其接近的疾病区分开来？这些问题都必须得到回答。”
+
+当前的模型也是一次性总结整个会话的，因此它不适合进行实时监测，例如在手术过程中追踪镇静深度。它的 20 分钟窗口期太短，无法捕捉完整的睡眠周期，而且它目前还无法解释记录的哪些部分驱动了特定的预测。
+
+卡塔比看到了通往临床的分阶段路径。首先，该模型可以为研究药物如何在整个人群中影响大脑的研究人员提供服务。接下来，它可以作为辅助分析工具支持临床医生，供他们结合其他测试结果进行解读。只有在此之后，最稳健的个体生物标志物才会提交给美国食品药品监督管理局（FDA）进行审批。
+
+对卡塔比而言，这项工作是更大转变的一部分。她表示：“人工智能正在从理解数字世界的图像和文本转向理解物理世界。还有什么物理系统比人体更重要呢？”
+
+该领域的的研究人员认为这是我们检查脑电图方式的一大进步。哈佛医学院神经病学助理教授内圭因·礼萨伊（Neguine Rezaii）虽然没有参与这项研究，但他评价道：“通过对整个记录进行建模并将其植根于神经科医生的报告和患者记录中，CLEF 捕捉到了短窗口模型所错漏的内容：脑电图模式在临床环境中随时间推移而复发和演变的方式。这一创新使自动脑电图分析更接近于专家的解读方式。”
+
+Meta 超智能实验室的研究数据项目经理卡特里娜·沙波瓦连科（Kateryna Shapovalenko）同样未参与该研究，她补充说：“这项工作令人兴奋的地方在于，研究人员正在重新思考人工智能模型应该从大脑活动中学习什么、它们需要多少上下文，以及如何衡量这种学习是否真的有用。这是构建能够更好地理解脑信号并支持现实世界临床应用的人工智能系统的重要一步。”
+
+曹鹏、米尔扎扎德和卡塔比与布列根和妇女医院及哈佛医学院的李钟宇（Jong Woo Lee）以及麻省总医院及哈佛医学院的亚历山大·维德诺维奇（Aleksandar Videnovic）共同撰写了这篇论文。这项研究将于 12 月在悉尼举行的 NeurIPS 2026 上发表。
+
+出版详情：曹鹏等，《CLEF：用于学习临床语义的脑电图基础模型》，arXiv（2026）。DOI: 10.48550/arxiv.2605.10817 期刊信息：arXiv
+
+核心医学概念：脑电图、电活动
+临床类别：神经病学、临床药理学</div>
                     </section>
                 </div>
             </section>
@@ -701,7 +752,7 @@ BridgeRNA 是在美国宇航局数据上训练以加速科学创新的一系列�
                         <p class="source-title">继续查看原始报道</p>
                         <p class="source-copy">来源：MedicalXpress · 将在新窗口打开发布者页面</p>
                     </div>
-                    <a class="source-link" href="https://medicalxpress.com/news/2026-12-nasa-foundation-medical.html" target="_blank" rel="noopener noreferrer">
+                    <a class="source-link" href="https://medicalxpress.com/news/2026-12-brain-language-ai-diseases-drug.html" target="_blank" rel="noopener noreferrer">
                         访问来源
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                             <path d="M14 5h5v5M19 5l-8 8M19 13v5a1 1 0 01-1 1H6a1 1 0 01-1-1V6a1 1 0 011-1h5"></path>
