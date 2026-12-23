@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="no-referrer">
-    <meta name="description" content="军团要塞二发布了最新安全与稳定性更新。主要修复内容包括：修复了爆炸爆头对无敌目标生效、物品测试菜单卡死、间谍伪装盒与工程师掌上电脑菜单关闭等多个游戏漏洞。同时，社区贡献者协助修复了多项模型、材质法线贴图及视觉特效错误。此外，更新还对多款饰品的绑定与背包图标进行了优化，并对地图如越轨、金属工厂和红木森林进行了视线阻挡、碰撞体积、机器人寻路及路线调整，以全面提升游戏的整体运行稳定性与平衡性。">
+    <meta name="description" content="团队要塞二发布了新更新。主要修复内容包括：修复了军械库界面中无法显示个人电子助理和工兵节日化外观模型的问题，解决了节日化飞刀无法投掷的故障，修正了火焰兵和重机枪手“没汗”嘲讽动作的音效缺失与时间同步问题，同时更新了骑士誓言与永久冻土帕卡大衣以解决模型穿模缺陷。该更新将在重启游戏时自动应用。">
     <meta name="theme-color" content="#f3f0e8">
-    <title>军团要塞 2 更新发布 · Daily Insight</title>
+    <title>军团要塞 2 更新已发布 · Daily Insight</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -568,7 +568,7 @@
                         <span aria-hidden="true">·</span>
                         <span>Steam Official</span>
                     </div>
-                    <h1 class="article-title">军团要塞 2 更新发布</h1>
+                    <h1 class="article-title">军团要塞 2 更新已发布</h1>
                     <p class="article-title-en" lang="en">Team Fortress 2 Update Released</p>
                 </div>
 
@@ -598,7 +598,7 @@
                         <p class="section-kicker">AI Insight</p>
                         <h2 id="insight-title" class="insight-title">深度解析</h2>
                     </div>
-                    <p class="insight-copy">这篇文章记录了经典多人射击游戏军团要塞 2 的一次日常更新日志。内容主要涵盖游戏引擎底层的错误修复、社区贡献的代码整合、饰品模型的材质与骨骼修正，以及多张官方地图的平衡性调整与寻路优化。其中大量修复来自热心玩家构成的社区贡献者，体现了这款长寿游戏独特的社区共建生态。地图调整则聚焦于阻挡违规视线、防止恶意建筑建造和修复机器人寻路，这些改动直接提升了竞技环境的公平性与对局流畅度，对于维持游戏的长期生命力与竞技平衡具有重要的现实意义。</p>
+                    <p class="insight-copy">本次发布的《军团要塞 2》更新日志主要聚焦于游戏细节的修复与优化，涵盖了武器外观渲染、道具投掷判定、角色嘲讽音效同步以及饰品穿模修正。值得注意的是，部分修复方案直接采纳自活跃的社区开发者（如 Piogre），这充分体现了 Valve 公司长期以来对社区共创生态的倚重。通过高频修复此类视觉与听觉层面的微小瑕疵，开发团队有效维持了这款运营多年的经典多人射击游戏的运行稳定性，保障了玩家在自定义外观与角色互动时的流畅体验，巩固了其长盛不衰的玩家粘性。</p>
                 </div>
             </section>
 
@@ -614,87 +614,27 @@
                             <h3 id="original-heading">英文原文</h3>
                             <span lang="en">Original</span>
                         </header>
-                        <div class="article-prose prose-en" lang="en">Security and stability improvements
+                        <div class="article-prose prose-en" lang="en">Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre)
 
 
 
-Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)
+Fixed not being able to throw a Festivized Flying Guillotine
 
 
 
-Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)
+Fixed missing Pyro sounds for Taunt: No Sweat!
 
 
 
-Fixed itemtest freezing the game when adding a cosmetic
+Fixed sound timing issue for Heavy&#39;s Taunt: No Sweat!
 
 
 
-Fixed The Freedom Staff&#39;s eagle not glowing when crit-boosted (community fix from Chickenman)
+Updated the Knight&#39;s Oath to fix clipping problems
 
 
 
-Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)
-
-
-
-Fixed Disguise Kit / Engineer PDA menu closing when another player&#39;s PDA is removed (community fix from cappy)
-
-
-
-Fixed inefficient lookup for item definitions by name (community fix from ficool2)
-
-
-
-Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps
-
-
-
-Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players
-
-
-
-Updated backpack icon for the Fancy Dress Uniform
-
-
-
-Updated the Captain Kringle Fixed rigging issues
-
-Fixed some clipping issues
-
-Updated the Jolly Jacket Fixed clipping problems
-
-Updated textures to fix blending issues
-
-Updated backpack icon
-
-Updated the Chimney Kickers Updated rigging to fix a problem with the Demoman
-
-Updated textures to fix blending issues
-
-Updated backpack icon
-
-Updated cp_outpost Blocked a sightline around A
-
-Adjusted routing around B
-
-Fixed some stuck spots
-
-Clipping and lighting improvements
-
-Updated cp_metalworks Added an updated navmesh. Bots should path properly out of the updated forward spawn.
-
-Fixed engineers being able to build in certain forward spawns
-
-Turned the collision off on certain pipes in the garage connector between middle and second
-
-Adjusted certain ramps to not have gaps or collision issues
-
-Updated pl_redwood Fixed zipline sounds playing indefinitely in some cases
-
-Fixed some unintended lines of sight
-
-Visual fixes and adjustments
+Updated the Permafrost Parka to fix clipping problems
 
 
 
@@ -706,41 +646,19 @@ An update to Team Fortress 2 has been released. The update will be applied autom
                             <h3 id="translation-heading">中文翻译</h3>
                             <span>AI Translation</span>
                         </header>
-                        <div class="article-prose prose-zh">安全性和稳定性改进
+                        <div class="article-prose prose-zh">修复了个人掌上电脑和工兵节日饰品模型在装备界面无法显示的问题（来自 Piogre 的社区修复）
 
-修复了爆炸爆头对无敌目标生效的问题（来自 HyperionCoding 的社区修复）
+修复了无法投掷节日化飞刀的问题
 
-修复了果汁先生（Mr. Juice）缺少 BLU 团队法线贴图的问题（来自 Chickenman 的社区修复）
+修复了火焰兵嘲讽动作“别出汗！”缺少声音的问题
 
-修复了添加饰品时 itemtest 会导致游戏冻结的问题
+修复了机枪手嘲讽动作“别出汗！”的声音时机问题
 
-修复了自由之杖（The Freedom Staff）的鹰在暴击提升时不会发光的问题（来自 Chickenman 的社区修复）
+更新了骑士誓言以修复模型穿模问题
 
-修复了微小木材（Tiny Timber）缺少材质参数的问题（来自 Chickenman 的社区修复）
+更新了永久寒霜派克大衣以修复模型穿模问题
 
-修复了当移除另一名玩家的 PDA 时，伪装盒 / 工程师 PDA 菜单会关闭的问题（来自 cappy 的社区修复）
-
-修复了按名称查找物品定义效率低下的问题（来自 ficool2 的社区修复）
-
-修复了永冻土、锯齿、前哨和雪堆在地图投票时使用错误图片的问题
-
-更新了装饰球稀有特效，修复了地面的雪粒子会透过玩家显示的问题
-
-更新了花式礼服制服的背包图标
-
-更新了克林格船长，修复了骨骼绑定问题，修复了一些穿模问题
-
-更新了欢乐夹克，修复了穿模问题，更新了纹理以修复混合问题，更新了背包图标
-
-更新了烟囱靴，更新了骨骼绑定以修复爆破手的相关问题，更新了纹理以修复混合问题，更新了背包图标
-
-更新了前哨站地图（cp_outpost），阻挡了 A 点周围的一条视线，调整了 B 点周围的路线，修复了一些卡住的位置，改进了碰撞和光照
-
-更新了金属工厂地图（cp_metalworks），添加了更新后的导航网格，机器人现在应该能从更新后的前沿重生点正确寻路，修复了工程师能够在某些前沿重生点建造建筑的问题，关闭了中路与二路之间车库连接处某些管道的碰撞体积，调整了某些坡道以消除缝隙或碰撞问题
-
-更新了红杉树地图（pl_redwood），修复了滑索声音在某些情况下无限播放的问题，修复了一些非预期的视线，进行了视觉修复和调整
-
-军团要塞 2 的一项更新已发布。重新启动军团要塞 2 时，该更新将自动应用。主要更改包括：</div>
+《军团要塞 2》已发布更新。重新启动《军团要塞 2》时将自动应用该更新。主要更改包括：</div>
                     </section>
                 </div>
             </section>
@@ -751,7 +669,7 @@ An update to Team Fortress 2 has been released. The update will be applied autom
                         <p class="source-title">继续查看原始报道</p>
                         <p class="source-copy">来源：Steam Official · 将在新窗口打开发布者页面</p>
                     </div>
-                    <a class="source-link" href="https://store.steampowered.com/news/299505/" target="_blank" rel="noopener noreferrer">
+                    <a class="source-link" href="https://store.steampowered.com/news/298269/" target="_blank" rel="noopener noreferrer">
                         访问来源
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                             <path d="M14 5h5v5M19 5l-8 8M19 13v5a1 1 0 01-1 1H6a1 1 0 01-1-1V6a1 1 0 011-1h5"></path>
