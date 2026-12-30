@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="no-referrer">
-    <meta name="description" content="中国开发者逆向分析发现Anthropic在Claude桌面客户端内置加密模块Umber Finch，该模块可在未经用户同意下远程扫描设备并回传信息，涉及153项系统查询及136个字段，涵盖硬件配置、网络环境、安全状态及追踪屏蔽情况等敏感数据。Anthropic回应称该模块用于打击批量运营与账号转售，未读取聊天记录，目前已停止测试并在新版本中移除，未来若重启将公开披露。">
+    <meta name="description" content="少数派重启 Matrix 周报并整合社区速递，分享了作者入手徕卡 Q2 Monochrom 黑白相机的扫街体验与折腾心得。一派热议栏目聚焦派友们在 AI 工具上的实际开销与订阅现状，以及对国行 Apple 智能上线一周的使用反馈。同时，周报还摘录了一周热门文章评论，涵盖国补政策、AI 行业动态及硬件体验等话题。">
     <meta name="theme-color" content="#f3f0e8">
     <title>【目标要求】：请将以下英文新闻标题准确地翻译成中文
-【英文原文】：派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等 · Daily Insight</title>
+【英文原文】：社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单 · Daily Insight</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -570,8 +570,8 @@
                         <span>少数派</span>
                     </div>
                     <h1 class="article-title">【目标要求】：请将以下英文新闻标题准确地翻译成中文
-【英文原文】：派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</h1>
-                    <p class="article-title-en" lang="en">派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等</p>
+【英文原文】：社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</h1>
+                    <p class="article-title-en" lang="en">社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单</p>
                 </div>
 
                 <dl class="article-facts" aria-label="文章信息">
@@ -591,7 +591,7 @@
             </header>
 
             <figure class="shell hero-image">
-                <img src="https://rssfile.sspai.com/2026/12/29/article/8621e5e1-a610-fa96-13fc-5346040f8b6a.png?imageMogr2/auto-orient/format/webp/ignore-error/1" alt="" aria-hidden="true">
+                <img src="https://rssfile.sspai.com/2026/6/30/article/831096df-1239-9d40-8cb1-c42319e8f9f3.png?imageMogr2/auto-orient/format/webp/ignore-error/1" alt="" aria-hidden="true">
             </figure>
 
             <section class="shell insight-section" aria-labelledby="insight-title">
@@ -600,7 +600,7 @@
                         <p class="section-kicker">AI Insight</p>
                         <h2 id="insight-title" class="insight-title">深度解析</h2>
                     </div>
-                    <p class="insight-copy">这篇新闻报道了一起典型的客户端软件隐私与安全风波。Anthropic 在 Claude 桌面客户端中隐蔽植入了名为 Umber Finch 的二进制扫描模块，在未经用户明确同意的前提下，收集了包括硬件指纹、网络配置以及用户行为特征在内的海量系统底层数据。这种做法引发了业界对大模型厂商数据收集边界的强烈担忧。从技术和商业逻辑来看，这类远程扫描模块通常被企业用于反作弊、风控以及打击账号批量倒卖等黑灰产行为。然而，其越界收集设备标识及追踪配置的做法，模糊了安全防御与越权监视的界限。事件最终以官方下线模块并公开致歉告收，这也给整个人工智能行业敲响了警钟：在追求商业安全和打击滥用的同时，绝不能以牺牲用户的知情权和隐私边界为代价，透明度与合规性永远是企业赢得信任的基石。</p>
+                    <p class="insight-copy">本文是少数派社区的精选内容回顾与派友讨论合集，涵盖了摄影器材折腾、AI工具消费与应用实践以及苹果智能等热门话题。AI深度解析部分聚焦于文章中高频出现的AI模型消费与API调用逻辑。随着大语言模型生态的日益繁荣，用户从早期的单一网页端订阅向多元化的API聚合平台（如各种Harness工具和多模型混用）演进。这种按量计费与模块化调用的商业逻辑，不仅大幅降低了高强度AI用户的综合成本，也反映出技术极客正通过定制化工作流实现生产力的深度重构与效率跃升。</p>
                 </div>
             </section>
 
@@ -616,7 +616,175 @@
                             <h3 id="original-heading">英文原文</h3>
                             <span lang="en">Original</span>
                         </header>
-                        <div class="article-prose prose-en" lang="en">据 Cybernews 报道，中国开发者 WildVariable 在逆向分析 Claude 桌面客户端时发现，Anthropic 在其中内置了一个名为 Umber Finch 的加密二进制模块，可在未经用户知情和同意的情况下远程启动设备扫描，并将收集到的信息回传至 Anthropic。该模块大小为 256KB，可执行 153 项系统查询，生成包含 136 个字段的 JSON 报告。收集的信息包括 Windows 用户名、GUID、TPM 背书公钥等设备标识符，以及硬件配置、网络环境、键鼠操作次数、系统运行时间和屏幕锁定状态等。密码学研究人员、Symbolic Software 创始人 Nadim Kobeissi 指出，该模块还可检查杀毒软件状态、磁盘加密、安全启动配置、Windows 激活状态、开放端口、DNS 和代理设置，甚至判断用户是否采取措施屏蔽 Anthropic 及其追踪服务。Anthropic 的 Addy Osmani 回应称，该模块用于测试识别批量运营账号及转售 Claude 访问权限的行为，未读取用户的聊天记录。目前相关测试已经停止，如果未来决定将其纳入正式的反滥用机制，公司将进一步披露其工作原理。新版本中该模块已被移除。来源</div>
+                        <div class="article-prose prose-en" lang="en">除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。
+
+上周社区速递：社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据
+
+🎉作者的新玩意
+
+为了让作者的投稿尽快与广大读者见面，我们调整了《新玩意》栏目中作者投稿部分的呈现方式和周期，作者投稿的「新玩意」后续会迁移至本栏目。投稿渠道与奖励方式仍与以往完全一致，详情参见文末。我们相信新鲜火热出炉的分享更能赢得大家的喜爱，也欢迎广大读者朋友们踊跃投稿。
+
+@别惹小炸毛：徕卡 Q2 Monochrom
+
+最近对扫街兴趣很大，喜欢在北京的大街胡同徒步，深度感受北京的繁华和历史的同时，记录下眼睛看到的那些有意思的瞬间。
+
+于是想挑选一台趁手的机器。之前长期使用过索尼 a6000，也体验过朋友的富士 X-E5 和索尼 a7C2，定焦、小三元变焦镜头也都尝试过。
+
+因为我更偏爱相机直出的效果，不想花大量时间在后期修图和调色上，朋友便给我推荐了富士 X100VI，定焦，便携，好看。但去店里摸了摸，感觉很普通，太像一台标准的「工作机」了——既然如此，要不直接一步到位，试试徕卡？
+
+徕卡全新机的价格无疑是令人咋舌的，M 系列搭配镜头要 10 万左右，Q 系列也至少要 6 万。不过，考虑到徕卡这种带点信仰属性的产品二手保值率极高，我便把目光转向了二手市场。
+
+按照一般全画幅相机「机身 + 镜头」约 2 万元的预算，我把目标锁定在了徕卡 Q2 系列。Leica Q2 发布于 2019 年 3 月，距今已有近八年，但硬件素质仍旧没有落伍：4730 万像素的全画幅传感器，配合那支素质极高的固定式 Summilux 28mm f/1.7 ASPH 镜头，放在 2026 年依然能交出极高的成像素质。
+
+难怪很多网友笑称，现在的二手 Q2 性价比奇高，简直是「买镜头送机身」。
+
+随后，我又发现了 Q2 家族里一款更特殊的机器——Leica Q2 Monochrom。它在完全沿用这套成熟架构的基础上，去除了传感器表面的彩色滤镜，换来了更纯粹的解析力、高达 13 档的动态范围，以及最高 100,000 的可用高感，夜晚的表现也更加出色。
+
+我自认还是摄影小白，但我明白，当技术和审美尚未成熟时，想要从「会按快门」进阶到「用镜头讲故事」，最好的办法是做减法。
+
+所以我选择了这台不可换镜头的全画幅黑白相机：我不再需要纠结用什么焦段，甚至不再需要考虑画面色彩，只需要专注于构图、光影和想记录的那个瞬间。此外，它的外观也更低调，取消了标志性的红标，机身刻字更加克制，反而透出一种别样的美感。
+
+在二手平台搜寻许久后，我找到了一位天津的卖家。询问了机器的基本情况，觉得成色和价格都尚可，便坐高铁去了天津——贵重物品当面交易更安心，同时也顺道来一场冬日街头摄影之旅，天津五大道和津湾广场沿线别具一格的西式历史建筑刚好适合试机。
+
+最终以 23800 元入手，整体算九成新。由于镜头相对机身偏沉，重心很容易前倾，加上这代的镜头盖设计比较松垮、容易脱落，导致方形遮光罩和镜头盖上的磕痕比较多，在意成色的朋友需要重点考察这两点。
+
+虽然之前已经在专卖店上手体验过，但真正拥有一台属于自己的徕卡时，那种精致感还是十分让人欣喜的。磨砂金属的机身质感、紧致的拨轮、阻尼与段落感舒适的对焦环和光圈环、经典的方形遮光罩，以及极易上手的菜单逻辑，都让我十分满意。
+
+这种精致感是很多工作机无法比拟的
+
+在五大道附近闲逛了一下午，第一时间感受到的就是它惊人的解析力与噪点控制，比我之前用过的相机好太多了。随着天色暗下来，它的夜景表现更是让我惊喜，克制的涂抹感和暗光下的锐度，让我确信自己选对了机器。当然，它的缺点也很明显，对焦偶尔不太令人满意，夜晚也容易高光过曝导致画面「死白」，不过这些都是我可以慢慢适应的点，谁让它是徕卡呢。
+
+通体磨砂黑的外观在扫街过程中非常的低调
+
+先分享一些样张吧，由于平台设置照片大小最大为 5MB，所以质量会有所损失，所有照片均未经过任何后期处理。整体看下来，28mm 这个焦段还是需要多练习，才能学会在杂乱的街头画面里讲好一个故事。
+
+最后聊聊我的一点街拍思考。很多街头摄影师都喜欢记录繁华城市背景下的拾荒者、环卫工人或流浪汉。以前拿着普通「工作机」时，我也会这么拍。
+
+但当我换上这台带有一定奢侈属性的徕卡，举起几万元的相机对准他们时，心里突然多了几分犹豫，我按下快门，究竟是在记录真实的世界，还是在消费苦难？所以这一次，我克制着没有把镜头对准他们。
+
+期待在接下来的一段时间里，能真正用好这台机器，试着讲好一些属于我自己的街头故事。
+
+💬一派热议
+
+在第 313 期一派讨论《2026 年你在 AI 上花了多少钱？》中，共有 373 名派友热情参与，十分感谢！
+
+Mirtle (+8) 基本每月 GPT Pro 200 刀。
+
+Leobai (+3) 上半年龙虾风潮刚刚兴起的时候，我最多也只是构建一些简单的自动化 skill 来加速科研里的文献搜取。当时因为对 GPT-4 时代的模型幻觉还有心理阴影，因此态度比较谨慎，甚至认为 AI 做的东西不太可用。
+
+但下半年以来用的越来越狠，先是买了小米 MiMo Token Plan 三十元档，结果一接 miloco 全天候视觉理解就烧光，顺便帮助我配置了家里的 Home Assistant。尝到甜头后，现在是开始尝试用它来做开发：
+
+我 fork 了一下云之幻老师的哔哩助理项目，在这个第三方客户端上加了一些日常用的功能，比如画质增强、CDN 优选，顺便用 net11 Reactor 这类的新框架重构一下。现在在 ATK 的 fuzzy63v2 到手以后，开始结合 Codex、Antigravity、DSH 一起攻关，强行抓开源方案抓键值，让 ATK 键盘走雷蛇的灯光控制，就，哇，AI 大人神力啊。
+
+Leobai (+1)：顺带一提 DSH 真的是买一点烧一点，全烧没了，完了还特别喜欢拖延长线任务里的工作，一直在写台账。Antigravity 和 Codex 的代码产出就相对多一点。 shihcheeng 回复 @Leobai (+1)：我去，这么帅，云之幻的项目在我学习 WinUI 开发的时候帮了不少忙，学习了不少，但是我实在不敢改大点的项目，害怕没一会儿烧完，我和你的心路差不多。 Leobai 回复 @shihcheeng：我倒不怕烧，反正 DSH 烧个一上午撑死十几块。这下梁文峰老师我还记得你了。
+
+chinyu (+2) 130 的 Plus 我合并 Tibo 全家，但是 65 的 Plus，Tibo 是我的赛博义父🌚🌚
+
+旭彦兮沐 (+1)：我也是这样，不敢退掉土区 499.99 里拉的订阅。 chinyu：在这一点上咕噜咕噜就不如 OpenAI 了。
+
+碱水结 (+2) 太忙了之后开自己电脑的时间都少了，做自己的玩具都不知道做什么，没有创意可言，所以停了其他订阅只用黑五开的半价 Gemini 20 刀了……（甚至最有用的是看各种检查单，咨询医疗建议，Premium Lite 去大部分视频广告……）
+
+内山莉塔 (+2) 前半年 OpenCode 的 DeepSeek 免费额度可以无限使用，后半年开始有限额，买 OpenCode Go 每月 10u 刚好用完。
+
+Soundtrack9407 (+2) 因为房屋装修而开的 ChatGPT Go 套餐，结果一发不可收拾，除了照明设计它不能完全搞定之外，其它的诸如水电、暖通、材质、风格、尺寸都可以给到很具体的方案和建议，相当于半个军师了。
+
+CanisAlpha：Go 真的够用吗，Plus 感觉都有点少了最近。 Soundtrack9407 回复 @CanisAlpha：网页没提示额度重置的事，如果需要 Codex 就不够。 CanisAlpha 回复 @Soundtrack9407：前几天我的 Chat 和 Work 合并了，然后现在和 Codex 一起共享额度了，五小时用完就只能在 Chat 里面用 6.2 Instant。
+
+李莫烦 (+2) 之前是开的 Claude 和 Codex 的 20 美元档，后来 Claude 拉闸，目前是 Codex 和 Antigravity，也是最低的 20 美元档。然后自己搭 VPS，买域名，花了一些，每个月大概 300 元以内吧。买域名真的会上瘾，陆陆续续买了七八个域名，全部吃灰。
+
+CanisAlpha (+1) 去年年底开始订阅 Gemini，过完年发现 3.5 Pro 拉了之后停止续费，6 月份开始订阅 Claude，8 月封号后换成 GPT，后续持续和 Claude 搏斗，还订了一个月 OpenCode Go。又被封号后现在换回哈基米，但同时也在续费 GPT，在考虑明年要不要开始订阅 20x 或 100x。偶尔白嫖公司配的 WorkBuddy，爽用 DeepSeek 和 MiniMax。
+
+minideerx (+1) 目前还是 WorkBuddy 免费积分用的多，也装了 DeepSeek Harness（试试水充了 10 元，用了 1 元多）。主要是没有编程等大的需求，日常办公处理，WorkBuddy 免费积分还够用，以后不送或不够用了再看是充个基础月会员还是 DeepSeek API。
+
+普通胖子 (+1) 70 块钱每个月的土区 GPT Plus + 610 一年的日区 Gemini Pro，用不完，根本用不完🤣
+
+kokdemo (+1) 1～4 月定的 Qoder 的基础档，1 个月 70；4～现在定 GPT Plus，一个月 140；11 月买了包年的 Gemini，99 刀；除此之外年初搞小龙虾，买了个服务器花了 100。
+
+微光寻迹者 (+1) 没在 AI 上花一分钱。说实话我个人在使用 AI 上并没有什么实际产出，我本来也不是软件开发者，很偶尔才 vibe code 个真的需要用的小项目，coding 充值也就完全没必要了；至于资料检索核实、日常聊天、帮忙打零工啥的 Qwen 4 的免费额度完全够用，难一点的活免费档 GPT 也能满足我的需求。重活还得是 Claude，只不过学生党丝毫不 care 五小时限额——烧完了期间多的是学习任务，反倒是强制我专注学习了哈哈。
+
+CG 艺术实验室 (+1) 我从未开过 GPT 和 Claude 的套餐，有几次差点点了 GPT Plus 免费试用一个月按钮，DeepSeek 让我成功忍住了。
+
+坦率地讲，我现在很怀疑自己使用 AI 的真实水平，我觉得用很强的模型做出来的东西，总感觉并没有多少属于自己，是它更厉害，并不是我的愿望厉害。模型太强的情况下，有时候下的那个命令，真的很难区分哪些是愿望，哪些是指令。
+
+最开始是 3 月份，玩龙虾的上古时期，买的 MiniMax 27 块 / 月试试水，但后来他们私自改了用量额度，就换了 OpenCode Go 10 刀 / 月，一直到现在。然后 10 月买了𝕏 8 刀 / 月那个基础套餐，主要用 Grok 无视一切的高质量搜索。然后，自从 DeepSeek 4.1 出来，太便宜，没怎么用过别的。然后，再加上 DeepSeek Harness 出来，自由度太高，也没怎么用过别的。除了体验下 GPT 的新功能之外，没有离开过 D 先生了。
+
+图中消费价格是按量计算的，实际开销 10 个月订阅费不到 500 元，我派的一篇稿费就能搞定。感谢我派🙏
+
+八肌大蛇：这个路由信息看板好酷，有链接吗？ CG 艺术实验室 回复 @八肌大蛇 (+1)：搜 magpie。
+
+Jensding (+1) 我想对那些给 AI 工具花了很多钱的大佬真心发问：你们给 AI 花出去的钱，有没有以现金的方式挣回来？
+
+shihcheeng (+3)：感觉除了视频生成那边可以挣，网文这样不知道受众对于网文 AI 的接受程度，其他我不知道怎么挣回来，如果你想开发一个软件，搞一个订阅，感觉只能搞便宜一点，走个量贩。毕竟现在这个时候，除非类似那种非常大型的软件或者有版权那种，比如流媒体这样，类似于记账、记事这样的软件你定价贵了，就会有其他人复刻。我今天就将开源的 buckwheat 加了一个短信自动记账的功能。我现在能想到就是尽可能将人力和 AI 达到一个平衡点。
+
+在第 314 期一派讨论《快速投票：国行 Apple 智能上线一周，「真香」还是「就这」？》中，共有 304 名派友热情参与，十分感谢！
+
+aicy (+3) 其实我觉得现在最实用的就是通知显示摘要这个功能🤔😂
+
+link_：+1，邮件摘要也不错，其他暂时无感。
+
+ZLNAEEZD (+1) 完全没用。既不无缝融入系统，操作结果也十分差，比如我试用的照片消除。
+
+章成 (+1) 能只开个通知摘要就好了。
+
+hAPPydOg (+1) 照片消除还是蛮好用的，还有智能通知摘要和减少干扰模式，对于收到很多「收到」但又不能屏蔽群的信息很有用。
+
+平凡思维 (+1) 每一次使用都要过一次千问，那我使用这个干什么？苹果原来说的隐私如何保证（当然我等屁民本来也没有什么隐私），但是心里不舒服就是不用。
+
+Vac (+1) 对于原生备忘录使用者，唯一有点用的就是写作工具，但使用频率也是微乎其微，付出的代价却是让本来就不怎么好用的触控条更难用了，单手模式纯靠运气。
+
+📢：下一期的一派讨论是《2026 年，有什么播客/书/影片让你安利给别人？》，也欢迎大家参与《飞速转动的 2026 年快要过去，来和它做个告别吧？》，一起来聊聊。
+
+📢一周热评
+
+来自文章 《派早报：国补带动销售超 2.4 万亿，将优化实施机制》：
+
+↳ 💬 关于「国补带动销售超 2.4 万亿，将优化实施机制」的热议：
+
+Jichuan (+0) 趁着国补力度最大的那年，基本上买齐了所有家具家电，顺便还换了电脑手机等等。
+
+Lee62 (+0) 我直接拼多多百亿补贴得了，管你这那的。想起之前还得守点去抢，最后也没便宜多少，跟个呆子一样。
+
+↳ 💬 关于「黄仁勋称英伟达将成为前沿模型公司」的热议：
+
+default (+0) 经此一役黄仁勋和英伟达都元气大伤，而且这一波尚未平息。
+
+阿尔诺维斯基 (+0) 软硬件两手抓？全都要！
+
+↳ 💬 关于「北京移动默认关闭境外来电与短信接收功能」的热议：
+
+噼哩啪啦砰 (+0) 看我们小区反诈通告，22、23 年那会还经常有被骗几十甚至上百万的，这几年顶天 10 万。感觉大家手里都没钱了。
+
+↳ 💬 关于「亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影」的热议：
+
+阿尔诺维斯基 (+0) 居然是二代蜘蛛侠主演，这不得不去尝尝咸淡了。
+
+来自文章 《使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad》：
+
+Jensding (+2) iPad mini 最大的优势是：便宜。不考虑成本谈优劣势是不公平的。
+
+社区摘要
+
+AI 工作流与思考
+
+自制应用与效率工具
+
+知识管理与折腾体验
+
+如果你也想分享「新玩意」🔉：
+
+获取 Matrix 社区写作权限并签署 Matrix 共创计划；
+
+在少数派独家发布一篇文章，在标题中标注「新玩意」前缀；
+
+用至少 800 字介绍产品，并配上 2-3 张产品的实拍图片；
+
+在网站个人信息中补充支付宝账号。
+
+成功入选本栏目还可以得到 108 元的「剁手红包」🧧。如果你有兴趣参与，就赶紧来稿吧！
+
+&gt; 下载少数派 客户端、关注 少数派公众号，了解更多的新玩意 🆒
+
+&gt; 特惠、好用的硬件产品，尽在 少数派 sspai 官方店铺 🛒</div>
                     </section>
 
                     <section class="language-column" aria-labelledby="translation-heading">
@@ -624,7 +792,175 @@
                             <h3 id="translation-heading">中文翻译</h3>
                             <span>AI Translation</span>
                         </header>
-                        <div class="article-prose prose-zh">According to Cybernews, Chinese developer WildVariable discovered during a reverse engineering analysis of the Claude desktop client that Anthropic embedded an encrypted binary module named Umber Finch within it. This module can remotely initiate device scans without user knowledge and consent, and transmit the collected information back to Anthropic. The module is 256KB in size, capable of executing 153 system queries, and generating a JSON report containing 136 fields. The collected information includes device identifiers such as Windows username, GUID, TPM endorsement public key, as well as hardware configuration, network environment, mouse and keyboard operation counts, system uptime, and screen lock status. Nadim Kobeissi, a cryptography researcher and founder of Symbolic Software, pointed out that the module can also check antivirus status, disk encryption, secure boot configuration, Windows activation status, open ports, DNS and proxy settings, and even determine whether users have taken measures to block Anthropic and its tracking services. Addy Osmani from Anthropic responded that the module was used to test the identification of bulk operation accounts and the resale of Claude access permissions, and did not read users&#39; chat logs. Currently, related testing has been stopped, and if the company decides to incorporate it into official anti-abuse mechanisms in the future, it will further disclose its working principles. The module has been removed in the new version. Source</div>
+                        <div class="article-prose prose-zh">Except for the homepage timeline and the selected showcases in the sidebar, many other excellent contents in the sspai Matrix community failed to get effective exposure due to various limitations. Therefore, we decided to restart the Matrix Weekly and add more community content and new gadget submissions from authors on this basis to present to everyone.
+
+Last week&#39;s community express: Community Express 171 | iPhone Duo, IKEA Star Lamp, and Annual Usage Data of sspai Friends
+
+🎉Author&#39;s New Gadgets
+
+In order to let authors&#39; submissions meet readers as soon as possible, we have adjusted the presentation method and cycle of the author submission section in the &#34;New Gadgets&#34; column, and the &#34;New Gadgets&#34; submitted by authors will be migrated to this column hereafter. The submission channels and reward methods remain exactly the same as before, and details can be found at the end of the article. We believe that freshly baked shares can better win everyone&#39;s love, and readers and friends are also welcome to submit enthusiastically.
+
+@Don&#39;t Mess with Little Fuzz: Leica Q2 Monochrom
+
+I have recently developed a strong interest in street photography, and I like walking through the streets and Hutongs in Beijing, deeply experiencing the prosperity and history of Beijing while recording those interesting moments seen by my eyes.
+
+Therefore, I wanted to pick a handy machine. I have used the Sony a6000 for a long time before, and I have also experienced my friend&#39;s Fujifilm X-E5 and Sony a7C2. Prime lenses and small-three-primary zoom lenses have also been tried.
+
+Because I prefer the direct-out effect of the camera and do not want to spend a lot of time on post-processing and color grading, my friend recommended the Fujifilm X100VI, which is a prime lens, portable, and good-looking. But after touching it in the store, it felt very ordinary, too much like a standard &#34;work machine&#34; - in that case, why not just go all the way in one step and try Leica?
+
+The price of a brand-new Leica is undoubtedly staggering, with the M series paired with lenses costing around 100,000, and the Q series at least 60,000. However, considering that Leica products with a bit of a faith attribute have extremely high second-hand retention rates, I turned my attention to the second-hand market.
+
+According to the budget of about 20,000 yuan for a general full-frame camera &#34;body + lens&#34;, I locked my target on the Leica Q2 series. Released in March 2019, Leica Q2 has been out for nearly eight years, but its hardware quality is still not outdated: a 47.3-megapixel full-frame sensor, combined with that extremely high-quality fixed Summilux 28mm f/1.7 ASPH lens, can still deliver extremely high imaging quality in 2026.
+
+No wonder many netizens laugh that the current second-hand Q2 has extremely high cost-effectiveness, which is simply &#34;buying the lens and getting the camera body for free&#34;.
+
+Later, I discovered an even more special machine in the Q2 family - the Leica Q2 Monochrom. While completely inheriting this mature architecture, it removes the color filter on the surface of the sensor in exchange for purer resolving power, a dynamic range of up to 13 stops, and usable high ISO up to 100,000, making night performance even more outstanding.
+
+I consider myself a photography novice, but I understand that when technology and aesthetics are not yet mature, the best way to progress from &#34;knowing how to press the shutter&#34; to &#34;telling stories with the lens&#34; is to subtract.
+
+So I chose this non-interchangeable-lens full-frame black and white camera: I no longer need to struggle with what focal length to use, or even consider picture colors, and just focus on composition, light and shadow, and the moment I want to record. In addition, its appearance is more low-key, removing the iconic red logo, and the body engraving is more restrained, revealing a unique aesthetic instead.
+
+After searching on the second-hand platform for a long time, I found a seller in Tianjin. After asking about the basic condition of the machine, thinking the condition and price were acceptable, I took the high-speed rail to Tianjin - face-to-face transactions for valuable items are more reassuring, and at the same time, I took the opportunity to have a winter street photography trip. The unique western-style historical buildings along the Tianjin Wudadao and Jinwan Plaza lines were just right for testing the machine.
+
+Finally, I bought it for 23,800 yuan, and the overall condition is considered 90% new. Since the lens is relatively heavy compared to the body, the center of gravity easily tilts forward. Coupled with the loose and easily detached lens cap design of this generation, there are many dents on the square hood and lens cap. Friends who care about the condition need to carefully inspect these two points.
+
+Although I had experienced it in the exclusive store before, when I truly owned a Leica of my own, the exquisite feeling was still very delightful. The frosted metal body texture, tight dials, focusing ring and aperture ring with comfortable damping and detent feelings, classic square hood, and easy-to-use menu logic all made me very satisfied.
+
+This exquisite feeling is incomparable to many work machines.
+
+Wandering around Wudadao for an afternoon, the first thing I felt was its amazing resolving power and noise control, which is much better than the cameras I used before. As it got dark, its night view performance surprised me even more. The restrained smearing feeling and sharpness in low light made me sure that I chose the right machine. Of course, its shortcomings are also very obvious: the autofocus is occasionally unsatisfactory, and it is easy to overexpose at night leading to &#34;dead white&#34; in the picture. However, these are all points I can slowly adapt to. Who asked it to be a Leica?
+
+The all-matte-black appearance is very low-key during street shooting
+
+Let&#39;s share some sample photos first. Since the platform sets the maximum photo size to 5MB, the quality will be somewhat lost, and all photos have not undergone any post-processing. Overall, the 28mm focal length still requires a lot of practice to learn how to tell a story in a messy street scene.
+
+Finally, let&#39;s talk about my thoughts on street photography. Many street photographers like to record scavengers, sanitation workers, or the homeless against the background of a bustling city. When holding a regular &#34;work machine&#34; before, I would also shoot like this.
+
+But when I switched to this Leica with a certain luxury attribute, raised the camera worth tens of thousands of yuan and aimed it at them, there was suddenly a bit more hesitation in my heart. When I pressed the shutter, was I recording the real world, or consuming suffering? So this time, I restrained myself from pointing the lens at them.
+
+I look forward to truly utilizing this machine well in the next period of time and trying to tell some street stories of my own.
+
+💬Sspai Hot Discussion
+
+In the 313th Sspai Discussion &#34;How much did you spend on AI in 2026?&#34;, a total of 373 sspai friends enthusiastically participated, thank you very much!
+
+Mirtle (+8) Basically GPT Pro 200 knife every month.
+
+Leobai (+3) When the lobster craze first emerged in the first half of the year, at most I only built some simple automation skills to accelerate literature retrieval in scientific research. At that time, because I still had psychological shadows about model hallucinations in the GPT-4 era, my attitude was relatively cautious, and I even thought that what AI made was not very usable.
+
+However, since the second half of the year, I have been using it harder and harder. First, I bought the Xiaomi MiMo Token Plan 30-yuan tier, and as a result, it burned out as soon as it connected to miloco for all-weather visual understanding, which also helped me configure Home Assistant at home. After tasting the sweetness, I am now starting to try to use it for development:
+
+I forked Teacher Yunzhihuan&#39;s Bilibili assistant project, added some daily-used functions on this third-party client, such as image quality enhancement and CDN preferred selection, and refactored it with new frameworks like net11 Reactor. Now, after getting my hands on the ATK fuzzy63v2, I began to combine Codex, Antigravity, and DSH to tackle hard problems, forcibly grabbing open-source solutions and key-value pairs, making the ATK keyboard follow Razer&#39;s lighting control. Well, wow, AI lord&#39;s divine power!
+
+Leobai (+1): By the way, DSH is really buying a little and burning a little, it burned out completely, and it is also particularly fond of dragging out work in long-running tasks, constantly writing accounts. The code output of Antigravity and Codex is relatively more. shihcheeng replied to @Leobai (+1): Damn, so handsome, Yunzhihuan&#39;s project helped me a lot when I was learning WinUI development, and I learned a lot, but I really didn&#39;t dare to modify larger projects, fearing it would burn out in a while. My mental journey was similar to yours. Leobai replied to @shihcheeng: I am not afraid of burning. Anyway, DSH burning for a morning is at most a dozen yuan. Teacher Liang Wenfeng, I still remember you.
+
+chinyu (+2) 130 Plus I merged Tibo family, but 65 Plus, Tibo is my cyber adoptive father 🌚🌚
+
+Xuxingximu (+1): Me too, I dare not cancel the Turkish region 499.99 Lira subscription. chinyu: In this regard, Gulu Gulu is not as good as OpenAI.
+
+Lianshuijie (+2) After being too busy, I spent less time opening my own computer, and I didn&#39;t know what to do when making my own toys. There was no creativity at all, so I stopped other subscriptions and only used the half-price Gemini 20 dollars opened on Black Friday... (Even the most useful is looking at various checklists, consulting medical advice, and Premium Lite to remove most video ads...)
+
+Uchiyama Rita (+2) In the first half of the year, OpenCode&#39;s DeepSeek free quota could be used infinitely, and in the second half of the year, there was a quota limit. Buying OpenCode Go for 10u a month was just right to use it up.
+
+Soundtrack9407 (+2) The ChatGPT Go package opened because of house decoration turned out to be out of control. Except that it could not completely handle lighting design, other things such as hydropower, HVAC, materials, style, and size could all give very specific plans and suggestions, equivalent to half a military advisor.
+
+CanisAlpha: Is Go really enough? Plus feels a little lacking recently. Soundtrack9407 replied to @CanisAlpha: The web page didn&#39;t prompt about the quota reset. If Codex is needed, it&#39;s not enough. CanisAlpha replied to @Soundtrack9407: A few days ago my Chat and Work were merged, and now they share the quota with Codex. Once the five hours are used up, I can only use 6.2 Instant in Chat.
+
+Li Mofan (+2) Previously, I subscribed to the 20-dollar tiers of Claude and Codex. Later, Claude crashed, and currently it&#39;s Codex and Antigravity, also the lowest 20-dollar tier. Then I set up a VPS by myself, bought a domain name, spent some money, and it&#39;s probably within 300 yuan a month. Buying domain names is really addictive. I bought seven or eight domain names one after another, all gathering dust.
+
+CanisAlpha (+1) I started subscribing to Gemini at the end of last year. After the Chinese New Year, I found that 3.5 Pro declined, so I stopped renewing. I started subscribing to Claude in June, and after being banned in August, I switched to GPT. I subsequently fought with Claude and also subscribed to OpenCode Go for a month. After being banned again, I now switched back to Hajimi, but at the same time, I am also renewing GPT, considering whether to start subscribing to 20x or 100x next year. Occasionally I free-ride on the company-equipped WorkBuddy, happily using DeepSeek and MiniMax.
+
+minideerx (+1) Currently, I still use WorkBuddy&#39;s free points the most, and I also installed DeepSeek Harness (tried the water by topping up 10 yuan, and used a little over 1 yuan). Mainly because there are no big demands like programming, and for daily office processing, WorkBuddy&#39;s free points are still enough. If it stops giving them away or is not enough in the future, I will see whether to top up a basic monthly membership or DeepSeek API.
+
+Ordinary Fatty (+1) 70 yuan per month for Turkish GPT Plus + 610 per year for Japanese Gemini Pro, can&#39;t use it up, simply can&#39;t use it up 🤣
+
+kokdemo (+1) Subscribed to Qoder&#39;s basic tier from January to April, 70 per month; subscribed to GPT Plus from April to now, 140 per month; bought annual Gemini in November, 99 dollars; in addition, started a lobster at the beginning of the year, bought a server for 100.
+
+Glimmer Tracer (+1) Didn&#39;t spend a penny on AI. To be honest, I personally don&#39;t have any actual output in using AI. I am not a software developer in the first place, and I only occasionally vibe-code a small project that really needs to be used, so coding top-ups are completely unnecessary; as for information retrieval and verification, daily chat, and helping with odd jobs, Qwen 4&#39;s free quota is completely enough, and harder tasks can also be met by the free tier of GPT. Hard work has to be done by Claude, but as a student party, I don&#39;t care about the 5-hour quota limit at all - once it&#39;s burned out, there are plenty of study tasks during that period, which instead forces me to focus on studying haha.
+
+CG Art Lab (+1) I have never opened the packages of GPT and Claude. I almost clicked the GPT Plus free trial for one month button a few times, and DeepSeek made me successfully hold back.
+
+Frankly speaking, I am now very skeptical of my true level of using AI. I feel that things made with very strong models don&#39;t feel like much of them belong to me. It is the model that is more powerful, not my wish that is powerful. When the model is too strong, sometimes the command given makes it really difficult to distinguish which are wishes and which are instructions.
+
+At the beginning, it was March, the ancient era of playing with lobsters. I bought MiniMax for 27 yuan/month to test the waters, but later they changed the usage quota without permission, so I switched to OpenCode Go for 10 dollars/month until now. Then in October, I bought the 𝕏 8 dollar/month basic package, mainly using Grok for high-quality search ignoring everything. Then, since DeepSeek 4.1 came out, it was too cheap, and I haven&#39;t used anything else much. Then, with DeepSeek Harness coming out, the degree of freedom is too high, and I haven&#39;t used anything else much either. Except for experiencing new features of GPT, I have never left Mr. D.
+
+The consumption prices in the figure are calculated based on volume, and the actual expenditure for 10 months of subscription fees is less than 500 yuan, which can be covered by a manuscript fee from sspai. Thanks to sspai 🙏
+
+Baji Dashe: This routing information dashboard looks cool, is there a link? CG Art Lab replied to @Baji Dashe (+1): Search magpie.
+
+Jensding (+1) I want to sincerely ask those big guys who have spent a lot of money on AI tools: Have the money you spent on AI been earned back in cash?
+
+shihcheeng (+3): I feel that except for the video generation side where money can be earned, and online literature where I don&#39;t know how acceptable AI is to the audience for online literature, I don&#39;t know how to earn it back in other areas. If you want to develop a piece of software and get a subscription, it feels like you can only price it cheaper and go for volume. After all, at this time, unless it is something like a very large software or has copyright, such as streaming media, software like bookkeeping and note-taking will be replicated by others if you price it high. Today I added an automatic SMS bookkeeping function to the open-source buckwheat. What I can think of now is to balance human labor and AI as much as possible.
+
+In the 314th Sspai Discussion &#34;Quick Vote: National Apple Intelligence online for a week, &#39;really sweet&#39; or &#39;just this&#39;?&#34;, a total of 304 sspai friends enthusiastically participated, thank you very much!
+
+aicy (+3) Actually, I think the most practical function right now is notification summary display 🤔😂
+
+link_: +1, email summary is also good, other things temporarily no feeling.
+
+ZLNAEEZD (+1) Completely useless. It neither seamlessly integrates into the system, nor is the operation result very poor, such as the photo erasure I tried.
+
+Zhang Cheng (+1) It would be fine to just turn on a notification summary.
+
+hAPPydOg (+1) Photo erasure is quite useful, and there are intelligent notification summaries and reduced distraction modes, which are very useful for group messages that receive a lot of &#34;received&#34; but cannot be blocked.
+
+Ordinary Thinking (+1) Every time I use it, I have to go through Qwen. Then what am I using this for? How can Apple&#39;s original promised privacy be guaranteed (of course, people like us don&#39;t have any privacy anyway), but it feels uncomfortable so I just don&#39;t use it.
+
+Vac (+1) For native Notes users, the only slightly useful thing is writing tools, but the usage frequency is also minimal. The price paid is making the already not-so-good Touch Bar even harder to use, and single-hand mode purely relies on luck.
+
+📢: The next sspai discussion is &#34;In 2026, what podcasts/books/movies do you want to recommend to others?&#34;, and everyone is also welcome to participate in &#34;The fast-spinning 2026 is about to pass, come and say goodbye to it?&#34;, to chat together.
+
+📢Weekly Hot Comments
+
+From the article &#34;Sspai Morning News: National subsidies drive sales to exceed 2.4 trillion, implementation mechanisms will be optimized&#34;:
+
+↳ 💬 Hot discussion on &#34;National subsidies drive sales to exceed 2.4 trillion, implementation mechanisms will be optimized&#34;:
+
+Jichuan (+0) Taking advantage of the year with the strongest national subsidies, I basically bought all furniture and appliances, and incidentally changed my computer and phone, etc.
+
+Lee62 (+0) I&#39;d rather just use Pinduoduo&#39;s tens of billions of subsidies. I don&#39;t care about this or that. I remember having to wait and grab things before, and in the end, it wasn&#39;t much cheaper, acting like a fool.
+
+↳ 💬 Hot discussion on &#34;Jensen Huang says Nvidia will become a frontier model company&#34;:
+
+default (+0) After this battle, Jensen Huang and Nvidia both suffered heavy losses, and this wave has not yet subsided.
+
+Arnovisky (+0) Grabbing both software and hardware with both hands? Want them all!
+
+↳ 💬 Hot discussion on &#34;Beijing Mobile turns off overseas call and SMS reception functions by default&#34;:
+
+Pilibalapeng (+0) Looking at the anti-fraud notices in our community, back in 2022 and 2023, people were often cheated of tens or even millions. In recent years, it&#39;s at most 100,000. It feels like everyone has no money in their hands.
+
+↳ 💬 Hot discussion on &#34;Amazon gives up portraying Sam Altman movie due to partnership concerns&#34;:
+
+Arnovisky (+0) It turned out to be starring the second-generation Spider-Man. I have to go and taste how it is.
+
+From the article &#34;After 30 days of using iPhone Duo, why I use my iPad less&#34;:
+
+Jensding (+2) The biggest advantage of iPad mini is: cheap. It is unfair to talk about pros and cons without considering cost.
+
+Community Summary
+
+AI Workflow and Thinking
+
+Self-made Applications and Efficiency Tools
+
+Knowledge Management and Tinkering Experience
+
+If you also want to share &#34;New Gadgets&#34; 🔉:
+
+Get Matrix community writing permissions and sign the Matrix Co-creation Plan;
+
+Exclusively publish an article on sspai, and mark the &#34;New Gadgets&#34; prefix in the title;
+
+Introduce the product with at least 800 words and attach 2-3 real-shot pictures of the product;
+
+Supplement your Alipay account in your website personal information.
+
+Successfully selected for this column can also get a 108-yuan &#34;spending red envelope&#34; 🧧. If you are interested in participating, come and submit your articles quickly!
+
+&gt; Download sspai client, follow sspai official account, to learn about more new gadgets 🆒
+
+&gt; Special offers and easy-to-use hardware products, all in sspai official store 🛒</div>
                     </section>
                 </div>
             </section>
@@ -635,7 +971,7 @@
                         <p class="source-title">继续查看原始报道</p>
                         <p class="source-copy">来源：少数派 · 将在新窗口打开发布者页面</p>
                     </div>
-                    <a class="source-link" href="https://sspai.com/post/121835" target="_blank" rel="noopener noreferrer">
+                    <a class="source-link" href="https://sspai.com/post/121846" target="_blank" rel="noopener noreferrer">
                         访问来源
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                             <path d="M14 5h5v5M19 5l-8 8M19 13v5a1 1 0 01-1 1H6a1 1 0 01-1-1V6a1 1 0 011-1h5"></path>
