@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="referrer" content="no-referrer">
-    <meta name="description" content="本次更新主要针对军团要塞二进行了多项修复与优化。修复了饰品滑块错误影响烟雾效果、节日武器阵营颜色显示错误等问题。对爱国者遗产、轰炸机指挥官等物品的材质、骨骼绑定和背包图标进行了更新。地图方面，对坚果狂欢节、永久寒霜、锯齿山和峡湾等地图进行了漏洞修复、碰撞优化、复活时间平衡、光照调整及视线阻挡处理，进一步提升了游戏整体表现。">
+    <meta name="description" content="本次更新主要针对军团要塞二进行了安全性和稳定性改进。修复了多项游戏漏洞，包括爆炸爆头对无敌目标生效、道具测试导致游戏冻结、伪装盒菜单意外关闭等社区反馈的问题。同时，更新了多款饰品的材质、图标、骨骼绑定及材质融合问题，优化了地图如突击、金属工厂和红木的视线、路线、碰撞体积及机器人寻路，提升了整体游戏体验。">
     <meta name="theme-color" content="#f3f0e8">
     <title>军团要塞 2 更新发布 · Daily Insight</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -598,7 +598,7 @@
                         <p class="section-kicker">AI Insight</p>
                         <h2 id="insight-title" class="insight-title">深度解析</h2>
                     </div>
-                    <p class="insight-copy">这段英文原文是知名多人竞技射击游戏《军团要塞 2》的官方更新日志。日志中频繁出现的材质、光照、碰撞体积、骨骼绑定以及视线阻挡等术语，构成了游戏开发与维护的核心技术环节。碰撞体积确保了玩家与游戏环境的物理交互准确无误；视线阻挡和复活时间平衡则是维持竞技公平性的关键商业与设计逻辑。通过采纳社区开发者的修复成果，官方展现了积极倾听玩家群体并优化生态的运营策略。这些看似微小的底层代码调整和美术微调，能够显著提升游戏的整体运行稳定性、视觉表现力以及长期可玩性，对保持这款运营多年的经典游戏焕发活力具有深远的影响。</p>
+                    <p class="insight-copy">这段更新日志展示了经典多人竞技游戏《军团要塞 2》在长期运营中对社区共创的高度依赖。文本中频繁出现的社区修复体现了 Valve 开放开发者生态、采纳玩家社群贡献的模式。内容涵盖了从底层代码优化、材质碰撞修复到地图平衡性调整等多个维度。其中，导航网格更新和视线阻挡调整直接关乎竞技对抗的公平性与流畅度，而大量饰品和特效的微调则维护了游戏的视觉美感。这种持续且细致的打磨，不仅延长了老牌游戏的生命周期，也维系了高度活跃的玩家生态。</p>
                 </div>
             </section>
 
@@ -614,63 +614,87 @@
                             <h3 id="original-heading">英文原文</h3>
                             <span lang="en">Original</span>
                         </header>
-                        <div class="article-prose prose-en" lang="en">Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics
+                        <div class="article-prose prose-en" lang="en">Security and stability improvements
 
 
 
-Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre)
+Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)
 
 
 
-Updated the Patriots Legacy Adjusted phong setting
+Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)
+
+
+
+Fixed itemtest freezing the game when adding a cosmetic
+
+
+
+Fixed The Freedom Staff&#39;s eagle not glowing when crit-boosted (community fix from Chickenman)
+
+
+
+Fixed missing material parameter for the Tiny Timber (community fix from Chickenman)
+
+
+
+Fixed Disguise Kit / Engineer PDA menu closing when another player&#39;s PDA is removed (community fix from cappy)
+
+
+
+Fixed inefficient lookup for item definitions by name (community fix from ficool2)
+
+
+
+Fixed Permafrost, Sawtooth, Outpost, and Snowbank using the wrong images when voting between maps
+
+
+
+Updated Ornamental Orb Unusual effect to fix snow particles on the floor showing up through players
+
+
+
+Updated backpack icon for the Fancy Dress Uniform
+
+
+
+Updated the Captain Kringle Fixed rigging issues
+
+Fixed some clipping issues
+
+Updated the Jolly Jacket Fixed clipping problems
+
+Updated textures to fix blending issues
 
 Updated backpack icon
 
-Updated the Bomber Commander Fixed issues with textues
+Updated the Chimney Kickers Updated rigging to fix a problem with the Demoman
 
-Upated rigging and LODs
+Updated textures to fix blending issues
 
 Updated backpack icon
 
-Updated pd_nutcracker Nutcracker&#39;s Voicelines start a few seconds later to avoid getting cut off by the announcer
+Updated cp_outpost Blocked a sightline around A
 
-Fixed an area portal window fading out at a short distance to stop players hiding behind it
+Adjusted routing around B
 
-Improved clipping
+Fixed some stuck spots
 
-Updated pl_permafrost Fixed an exploit allowing Engineers to build out of bounds near Point B and in a few other spots
+Clipping and lighting improvements
 
-Increased fade distances on several tree and payload track models to prevent them from disappearing prematurely
+Updated cp_metalworks Added an updated navmesh. Bots should path properly out of the updated forward spawn.
 
-Balanced respawn wave times for both teams
+Fixed engineers being able to build in certain forward spawns
 
-Added a missing func_respawnroomvisualizer to BLU&#39;s second spawn
+Turned the collision off on certain pipes in the garage connector between middle and second
 
-Adjusted sunlight and ambient shadow lighting to reduce the yellow tint
+Adjusted certain ramps to not have gaps or collision issues
 
-Removed unnecessary cover on the stairs inside the small wooden building near Point B
+Updated pl_redwood Fixed zipline sounds playing indefinitely in some cases
 
-Minor lighting adjustments in several areas
+Fixed some unintended lines of sight
 
-Updated pl_sawtooth Fixed tree models using an outdated version
-
-Fixed a spot the cart could get players stuck in around the D underground area
-
-Fixed a spot in BLU&#39;s last spawn where players could build
-
-Added door that unlocks after C capture, that prevents RED Snipers from standing in the dumping shack
-
-3d skybox improvements
-
-Clipping, detailing and level geometry improvements
-
-Updated koth_fjord Engineers can no longer build inside the spawn
-
-Adjusted respawn waves
-
-Blocked certain sightlines
-
-Minor visual changes
+Visual fixes and adjustments
 
 
 
@@ -682,43 +706,67 @@ An update to Team Fortress 2 has been released. The update will be applied autom
                             <h3 id="translation-heading">中文翻译</h3>
                             <span>AI Translation</span>
                         </header>
-                        <div class="article-prose prose-zh">修复了调整异常滑块同时会影响饰品烟雾效果的问题
+                        <div class="article-prose prose-zh">安全性和稳定性改进
 
-修复了节日化武器在兵种选择、玩家界面以及其他区域对蓝队显示为红色的问题（来自社区成员 Piogre 的修复）
+修复了爆炸爆头在无敌目标上生效的问题（来自 HyperionCoding 的社区修复）
 
-更新了爱国者遗产的材质高光设置
+修复了果汁先生（Mr. Juice）缺少 BLU 团队法线贴图的问题（来自 Chickenman 的社区修复）
+
+修复了添加饰品时 itemtest 会导致游戏冻结的问题
+
+修复了自由之杖（The Freedom Staff）的鹰在暴击强化时不发光的问题（来自 Chickenman 的社区修复）
+
+修复了微小木材（Tiny Timber）缺少材质参数的问题（来自 Chickenman 的社区修复）
+
+修复了当其他玩家的 PDA 被移除时，伪装工具包 / 工程师 PDA 菜单会关闭的问题（来自 cappy 的社区修复）
+
+修复了通过名称查找物品定义效率低下的问题（来自 ficool2 的社区修复）
+
+修复了永冻土（Permafrost）、锯齿（Sawtooth）、前哨站（Outpost）和雪堆（Snowbank）在地图投票时使用错误图片的问题
+
+更新了饰品球（Ornamental Orb）奇异特效，修复了地面的雪粒子会透过玩家显示的问题
+
+更新了华丽礼服制服（Fancy Dress Uniform）的背包图标
+
+更新了克林格船长（Captain Kringle），修复了骨骼绑定问题
+
+修复了一些模型穿模问题
+
+更新了欢乐夹克（Jolly Jacket），修复了模型穿模问题
+
+更新了纹理以修复混合问题
 
 更新了背包图标
 
-更新了轰炸机指挥官，修复了材质问题
-更新了骨骼绑定和细节层次模型
+更新了烟囱踢踏鞋（Chimney Kickers），更新了骨骼绑定以修复爆破手的问题
+
+更新了纹理以修复混合问题
+
 更新了背包图标
 
-更新了极地核桃夹子地图，核桃夹子的语音延迟几秒播放，以避免被播报员语音打断
-修复了一个区域传送门窗口在很短距离内淡出的问题，防止玩家藏在其身后
-改进了碰撞体积
+更新了前哨站地图（cp_outpost），阻挡了 A 点周围的一个视线死角
 
-更新了永冻之土地图，修复了一个允许工程师在 B 点附近及其他几个地点进行违规建造的漏洞
-增加了几处树木和推车轨道模型的淡出距离，防止它们过早消失
-平衡了双方队伍的复活波次时间
-为蓝队的第二个复活点添加了一个缺失的复活室可视化组件
-调整了阳光和环境阴影光照，以减少黄色色调
-移除了 B 点附近小木屋内部楼梯上不必要的掩体
-对多个区域进行了微光照调整
+调整了 B 点周围的路线
 
-更新了锯齿地图，修复了树木模型使用过时版本的问题
-修复了推车在 D 点地下区域附近可能卡住玩家的一个位置
-修复了蓝队最后一个复活点中玩家可以建造建筑的一个位置
-添加了一扇在 C 点占领后解锁的门，防止红队狙击手站在倾倒小屋内
-三维天空盒改进
-碰撞、细节和关卡几何体改进
+修复了一些卡住的位置
 
-更新了峡湾地图，工程师现在不能在复活点内部建造建筑
-调整了复活波次
-阻挡了某些视线
-微小的视觉改动
+优化了模型碰撞和光照
 
-《军团要塞 2》已发布更新。重新启动《军团要塞 2》时将自动应用此更新。主要更改包括：</div>
+更新了金属工厂地图（cp_metalworks），添加了更新后的导航网格。现在机器人应该能从更新的前线复活点正确寻路
+
+修复了工程师能够在某些前线复活点建造建筑的问题
+
+关闭了中路与二路之间车库连接处某些管道的碰撞
+
+调整了某些坡道，使其不再有缝隙或碰撞问题
+
+更新了红木地图（pl_redwood），修复了高空滑索声音在某些情况下无限播放的问题
+
+修复了一些非预期的视线
+
+视觉修复和调整
+
+《军团要塞 2》（Team Fortress 2）已发布更新。重新启动游戏后，该更新将自动应用。主要更改包括：</div>
                     </section>
                 </div>
             </section>
@@ -729,7 +777,7 @@ An update to Team Fortress 2 has been released. The update will be applied autom
                         <p class="source-title">继续查看原始报道</p>
                         <p class="source-copy">来源：Steam Official · 将在新窗口打开发布者页面</p>
                     </div>
-                    <a class="source-link" href="https://store.steampowered.com/news/298588/" target="_blank" rel="noopener noreferrer">
+                    <a class="source-link" href="https://store.steampowered.com/news/299505/" target="_blank" rel="noopener noreferrer">
                         访问来源
                         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                             <path d="M14 5h5v5M19 5l-8 8M19 13v5a1 1 0 01-1 1H6a1 1 0 01-1-1V6a1 1 0 011-1h5"></path>
